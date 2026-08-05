@@ -1,0 +1,48 @@
+# Dependencies
+<<<<<<< HEAD
+frontend/node_modules/
+backend/node_modules/
+
+# Build folders
+frontend/dist/
+backend/dist/
+frontend/build/
+
+# Environment files
+.env
+frontend/.env
+backend/.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+=======
+node_modules/
+**/node_modules/
+Back End/node_modules/
+Front End/node_modules/
+
+# Build outputs
+build/
+coverage/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE & OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+>>>>>>> 4f8e75cdcb44bbac7fcea6537d68fa22cd6f125a

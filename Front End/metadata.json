@@ -1,0 +1,6 @@
+{
+  "name": "GameBridge",
+  "description": "Stream Android games directly to your Xbox Series S with ultra-low latency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
